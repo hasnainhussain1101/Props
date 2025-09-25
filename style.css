@@ -1,0 +1,657 @@
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.bg {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: -8px;
+    margin-right: -8px;
+    margin-left: -8px;
+    background-image: url('bg1.PNG');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.top {
+    padding-left: 20px;
+    padding-right: 20px;
+    display: flex;
+    margin-top: 19px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    width: 93%;
+}
+.top .nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 420px;
+}
+.top .logo {
+    color: rgb(61, 101, 130);
+    cursor: pointer;
+}
+.house h1 {
+    color: white;
+}
+.search input {
+    width: 300px;
+    height: 40px;
+    border-radius: 100px;
+    border: none;
+    outline: none;
+}
+.btn1 {
+    border: none;
+    border-radius: 100px;
+    outline: 1px solid black;
+    height: 40px;
+    width: 100px;
+    background: linear-gradient(to right, #ff00ff 0%, #3399ff 100%);
+    color: white;
+    border: 1px solid rgba(0, 0, 255, 0);
+}
+h6 {
+    color: rgba(0, 0, 0, 0);
+    cursor: default;
+}
+.house .para1 {
+    color: white;
+    width: 500px;
+}
+.house .para2 {
+    color: white;
+    width: 140px;
+    text-decoration: underline;
+}
+.house .para2:hover {
+    text-decoration: none;
+    cursor: pointer;
+}
+.nav p:hover {
+    cursor: pointer;
+    color: rgb(89, 140, 177);
+    transition: 0.3s;
+}
+.card1 {
+    width: 150px;
+    background-color: white;
+    height: 140px;
+    width: 270px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 1px 10px 1px;
+    cursor: default;
+}
+.card1 img {
+    width: 80px;
+}
+.card2 {
+    width: 150px;
+    background-color: white;
+    height: 140px;
+    width: 270px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 1px 10px 1px;
+    cursor: default;
+}
+.card2 img {
+    width: 80px;
+}
+.card3 {
+    width: 150px;
+    background-color: white;
+    height: 140px;
+    width: 270px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 1px 10px 1px;
+    cursor: default;
+}
+.card3 img {
+    width: 80px;
+}.card4 {
+    width: 150px;
+    background-color: white;
+    height: 140px;
+    width: 270px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 1px 10px 1px;
+    cursor: default;
+}
+.card4 img {
+    width: 80px;
+}
+.cards {
+    display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    top: 55px;
+    width: 100%;
+}
+.ccard1 img {
+    width: 300px;
+}
+.materials {
+    display: flex;
+    justify-content: space-between;
+    width: 160px;
+}
+.ccard1 {
+    width: 300px;
+}
+.txt {
+    padding-left: 10px;
+}
+.txt h1 {
+    width: 180px;
+    border-bottom: 3px solid rgb(177, 4, 4);
+}
+.txt p {
+    color: rgb(143, 141, 141);
+}
+.ccard2{
+    width: 300px;
+}
+.ccard2 img {
+    width: 300px;
+}
+.ccard3{
+    width: 300px;
+}
+.ccard3 img {
+    width: 300px;
+}
+.ccard3{
+    width: 300px;
+}
+.ccard3 img {
+    width: 300px;
+}
+.property-cards {
+    display: flex;
+    justify-content: space-evenly;
+    cursor: default;
+}
+.properties h1 {
+    color: rgb(80, 114, 164);
+    cursor: default;
+}
+.reviews img {
+    width: 80px;
+    border-radius: 100px;
+}
+.para3 {
+    color: rgb(42, 170, 216);
+    font-weight: 600;
+}
+.para5 {
+    color: rgb(148, 147, 147);
+}
+.first-review {
+    width: 380px;
+}
+.second-review {
+    width: 380px;
+}
+.third-review {
+    width: 380px;
+}
+.reviews {
+    display: flex;
+    justify-content: space-evenly;
+    cursor: default;
+}
+.review-hd {
+    cursor: default;
+    color: rgb(2, 115, 156);
+}
+.details h1 {
+    color: rgb(2, 115, 156);
+    cursor: default;
+    width: 430px;
+    text-align: center;
+}
+.details p {
+    color: rgb(145, 144, 144);
+    cursor: default;
+    width: 590px;
+    text-align: center;
+}
+.next img{
+    width: 600px;
+    height: 400px;
+}
+.shield {
+    background-color: rgb(196, 195, 195);
+    border-radius: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+}
+.user {
+    background-color: rgb(196, 195, 195);
+    border-radius: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+}
+.house2 {
+    background-color: rgb(196, 195, 195);
+    border-radius: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+}
+.house2:hover {
+    border: 3px solid rgb(17, 148, 209);
+    color: rgb(48, 126, 163);
+    cursor: pointer;
+    transition: 0.3s;
+}
+.shield:hover {
+    border: 3px solid rgb(17, 148, 209);
+    color: rgb(48, 126, 163);
+    cursor: pointer;
+    transition: 0.3s;
+}
+.user:hover {
+    border: 3px solid rgb(17, 148, 209);
+    color: rgb(48, 126, 163);
+    cursor: pointer;
+    transition: 0.3s;
+}
+.next {
+    display: flex;
+    justify-content: space-around;
+}
+.hhouse {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 620px;
+}
+.uuser {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 620px;
+}
+.sshield {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 620px;
+}
+.first h1 {
+    color: rgb(2, 115, 156);
+}
+.first p {
+    color: rgb(144, 144, 144);
+}
+.second h1 {
+    color: rgb(2, 115, 156);
+}
+.second p {
+    color: rgb(114, 114, 114);
+}
+.third h1 {
+    color: rgb(2, 115, 156);
+}
+.third p {
+    color: rgb(144, 144, 144);
+}
+.fourth h1 {
+    color: rgb(2, 115, 156);
+}
+.fourth p {
+    color: rgb(114, 114, 114);
+}
+.counts {
+    width: 90%;
+    display: flex;
+    justify-content: space-around;
+}
+.last {
+    width: 600px;
+}
+.llast {
+    background-color: rgba(0, 0, 0, 0.071);
+    height: 680px;
+}
+.card11 img {
+    width: 80px;
+    border-radius: 100px;
+    position: relative;
+    bottom: 40px;
+}
+.card11 {
+    background-color: white;
+    border-radius: 10px;
+    width: 300px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.ccard11 {
+    position: relative;
+    bottom: 20px;
+}
+.card12 img {
+    width: 80px;
+    border-radius: 100px;
+    position: relative;
+    bottom: 40px;
+}
+.card12 {
+    background-color: white;
+    border-radius: 10px;
+    width: 300px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.ccard12 {
+    position: relative;
+    bottom: 20px;
+}
+.card13 img {
+    width: 80px;
+    border-radius: 100px;
+    position: relative;
+    bottom: 40px;
+}
+.card13 {
+    background-color: white;
+    border-radius: 10px;
+    width: 300px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.ccard13 {
+    position: relative;
+    bottom: 20px;
+}
+.last-cards {
+    display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    top: 100px;
+    cursor: default;
+}
+.ppara1 {
+    color: rgb(114, 114, 114);
+}
+.last-cards h1 {
+    color: rgb(2, 115, 156);
+}
+.foot h1 {
+    color: rgb(2, 115, 156);
+    cursor: default;
+}
+.foot button {
+    background: linear-gradient(to right, #6601a9 0%, #ff00ff 100%);
+    color: white;
+    cursor: pointer;
+    border: 1px solid rgba(0, 0, 255, 0);
+    border-radius: 100px;
+    height: 50px;
+    width: 230px;
+}
+.foot {
+    background-color: rgba(0, 0, 0, 0.13);
+}
+.last h1 {
+    color: rgb(2, 115, 156);
+}
+.last p {
+    color: rgb(114, 114, 114);
+}
+.contact .first-p {
+    width: 70px;
+    color: rgb(2, 115, 156);
+    font-weight: 700;
+    cursor: default;
+    transition: 0.3s;
+}
+.contact .second-p {
+    width: 300px;
+    color: rgb(114, 114, 114);
+}
+.second-p:hover {
+    color: black;
+    cursor: pointer;
+    border-bottom: 3px solid rgb(42, 170, 216);
+    transition: 0.3s;
+}
+.contact .third-p {
+    width: 125px;
+    color: rgb(114, 114, 114);
+}
+.third-p:hover {
+    color: black;
+    cursor: pointer;
+    border-bottom: 3px solid rgb(42, 170, 216);
+    transition: 0.3s;
+}
+.contact .fourth-p {
+    width: 125px;
+    color: rgb(114, 114, 114);
+}
+.fourth-p:hover {
+    color: black;
+    cursor: pointer;
+    border-bottom: 3px solid rgb(42, 170, 216);
+    transition: 0.3s;
+}
+.contact .fifth-p {
+    width: 150px;
+    color: rgb(114, 114, 114);
+}
+.fifth-p:hover {
+    color: black;
+    cursor: pointer;
+    border-bottom: 3px solid rgb(42, 170, 216);
+    transition: 0.3s;
+}
+.sources .one {
+    cursor: default;
+    width: 60px;
+    color: rgb(2, 115, 156);
+    font-weight: 700;
+}
+.sources .two {
+    width: 64px;
+    color: rgb(114, 114, 114);
+}
+.two:hover {
+    color: black;
+    cursor: pointer;
+    border-bottom: 3px solid rgb(42, 170, 216);
+    transition: 0.3s;
+}
+.sources .three {
+    width: 60px;
+    color: rgb(114, 114, 114);
+}
+.three:hover {
+    color: black;
+    cursor: pointer;
+    border-bottom: 3px solid rgb(42, 170, 216);
+    transition: 0.3s;
+}
+.sources .four {
+    width: 42px;
+    color: rgb(114, 114, 114);
+}
+.four:hover {
+    color: black;
+    cursor: pointer;
+    border-bottom: 3px solid rgb(42, 170, 216);
+    transition: 0.3s;
+}
+.sources .five {
+    width: 50px;
+    color: rgb(114, 114, 114);
+}
+.five:hover {
+    color: black;
+    cursor: pointer;
+    border-bottom: 3px solid rgb(42, 170, 216);
+    transition: 0.3s;
+}
+.sources .six {
+    width: 43px;
+    color: rgb(114, 114, 114);
+}
+.six:hover {
+    color: black;
+    cursor: pointer;
+    border-bottom: 3px solid rgb(42, 170, 216);
+    transition: 0.3s;
+}
+.sources .seven {
+    width: 50px;
+    color: rgb(114, 114, 114);
+}
+.seven:hover {
+    color: black;
+    cursor: pointer;
+    border-bottom: 3px solid rgb(42, 170, 216);
+    transition: 0.3s;
+}
+.sources2 .eight {
+    width: 60px;
+    color: rgb(114, 114, 114);
+}
+.eight:hover {
+    color: black;
+    cursor: pointer;
+    border-bottom: 3px solid rgb(42, 170, 216);
+    transition: 0.3s;
+}
+.sources2 .nine {
+    width: 60px;
+    color: rgb(114, 114, 114);
+}
+.nine:hover {
+    color: black;
+    cursor: pointer;
+    border-bottom: 3px solid rgb(42, 170, 216);
+    transition: 0.3s;
+}
+.sources2 .ten {
+    width: 55px;
+    color: rgb(114, 114, 114);
+}
+.ten:hover {
+    color: black;
+    cursor: pointer;
+    border-bottom: 3px solid rgb(42, 170, 216);
+    transition: 0.3s;
+}
+.sources2 .elevin {
+    width: 30px;
+    color: rgb(114, 114, 114);
+}
+.elevin:hover {
+    color: black;
+    cursor: pointer;
+    border-bottom: 3px solid rgb(42, 170, 216);
+    transition: 0.3s;
+}
+.sources2 .twelve {
+    width: 30px;
+    color: rgb(114, 114, 114);
+}
+.twelve:hover {
+    color: black;
+    cursor: pointer;
+    border-bottom: 3px solid rgb(42, 170, 216);
+    transition: 0.3s;
+}
+.sources2 .thirteen {
+    width: 60px;
+    color: rgb(114, 114, 114);
+}
+.thirteen:hover {
+    color: black;
+    cursor: pointer;
+    transition: 0.3s;
+    border-bottom: 3px solid rgb(42, 170, 216);
+}
+.links .ek {
+    color: rgb(2, 115, 156);
+    width: 37px;
+}
+.links .do {
+    color: rgb(114, 114, 114);
+    width: 73px;
+}
+.do:hover {
+    color: black;
+    cursor: pointer;
+    border-bottom: 3px solid rgb(42, 170, 216);
+    transition: 0.3s;
+}
+.links .teen {
+    color: rgb(114, 114, 114);
+    width: 65px;
+}
+.teen:hover {
+    color: black;
+    cursor: pointer;
+    border-bottom: 3px solid rgb(42, 170, 216);
+    transition: 0.3s;
+}
+.links .chaar {
+    color: rgb(114, 114, 114);
+    width: 78px;
+}
+.chaar:hover {
+    color: black;
+    cursor: pointer;
+    border-bottom: 3px solid rgb(42, 170, 216);
+    transition: 0.3s;
+}
+.outro {
+    display: flex;
+    justify-content: space-around;
+    background-color: rgba(0, 0, 0, 0.13);
+    padding-top: 100px;
+}
+.lastlast {
+    background-color: rgba(0, 0, 0, 0.13);
+    height: 200px;
+    cursor: default;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sources2 {
+    position: relative;
+    top: 36px;
+}
